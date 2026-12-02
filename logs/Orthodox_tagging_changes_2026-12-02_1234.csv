@@ -1,0 +1,412 @@
+﻿Verse,Word,Change,Before,After
+TOB 8:19,δεκατεσσάρων,lemma corrected,δεκατεσσάρων G1180 ιδ  A-NUI,δεκατεσσάρων G1180 δεκατέσσαρες M A-GPM
+TOB 8:20,δεκατέσσαρες,lemma corrected,δεκατέσσαρες G1180 ιδ  A-NUI,δεκατέσσαρες G1180 δεκατέσσαρες M A-NUI
+TOB 10:7,δεκατέσσαρες,lemma corrected,δεκατέσσαρες G1180 ιδ  A-NUI,δεκατέσσαρες G1180 δεκατέσσαρες M A-NUI
+JDT 1:12,καὶἐθυμώθη,split fused words,καὶἐθυμώθη,καὶ ἐθυμώθη
+JDT 2:5,δεκαδύο,"number corrected (δεκαδύο, G1177)",δεκαδύο G1427 δώδεκα  A-NUI,δεκαδύο G1177 δεκαδύο M A-NUI
+JDT 2:15,δεκαδύο,"number corrected (δεκαδύο, G1177)",δεκαδύο G1427 δώδεκα  A-NUI,δεκαδύο G1177 δεκαδύο M A-NUI
+JDT 5:4,διατὶ,tagged as the adverb διατί,διατὶ G1223 διά  PREP,διατὶ G1302 διατί D ADV-I
+JDT 7:2,δεκαδύο,"number corrected (δεκαδύο, G1177)",δεκαδύο G1427 δώδεκα  A-NUI,δεκαδύο G1177 δεκαδύο M A-NUI
+JDT 16:16,διαπαντός,tagged as the adverb διαπαντός,διαπαντός G1223 διά  PREP,διαπαντός G1275 διαπαντός D ADV
+WIS 4:20,ἐξεναντίας,tagged (ἐξ ἐναντίας written as one word),ἐξεναντίας G1537 ἐκ  PREP,"ἐξεναντίας G1537,G1727 ἐκ ἐναντίος P+A1A-GSF ADV"
+WIS 13:13,συμπεφηκός,misprint corrected (Rahlfs),συμπεφηκός    ,συμπεφυκός G4855 συμφύω V1-XAPNSM V-RAP-NSN
+WIS 16:3,εἰδέ χθειαν,joined split word,εἰδέ χθειαν,εἰδέχθειαν
+WIS 18:1,κἀκεῖνοι,number and lemma corrected (crasis),κἀκεῖνοι G12331 καΐἐκεῖνος C+R-NPM ,κἀκεῖνοι G2548 κἀκεῖνος C+RD-NPM D-NPM-K
+SIR 1:1,ἑβραϊστὶ,codes corrected (adverb),ἑβραϊστὶ G1447 Ἑβραϊστί N- N-NSM,ἑβραϊστὶ G1447 ἑβραϊστί D ADV
+SIR 7:18,Σουφείρ,tagged (unknown form),Σουφείρ    ,Σουφείρ G9162 Σουφιρ N-GS N-PRI
+SIR 14:3,ἱνατί,tagged as the adverb ἱνατί,ἱνατί G2443 ἵνα  CONJ,ἱνατί G2444 ἱνατί D ADV-I
+SIR 17:15,διαπαντός,tagged as the adverb διαπαντός,διαπαντός G1223 διά  PREP,διαπαντός G1275 διαπαντός D ADV
+SIR 19:27,συγκύφων,misprint corrected,συγκύφων    ,συγκύπτων G4794 συγκύπτω V1-PAPNSM V-PAP-NSM
+SIR 19:27,ἑτεροκωφῶν,tagged as Rahlfs ἐθελοκωφῶν (review),ἑτεροκωφῶν    ,ἑτεροκωφῶν G15584 ἐθελοκωφέω VAI-PAPNSM V-PAP-NSM
+SIR 23:10,διαπαντὸς,tagged as the adverb διαπαντός,διαπαντὸς G1223 διά  PREP,διαπαντὸς G1275 διαπαντός D ADV
+SIR 23:11,διακενῆς,tagged (διὰ κενῆς written as one word),διακενῆς G1223 διά  PREP,"διακενῆς G1223,G2756 διά κενός P+A1-GSF ADV"
+SIR 23:19,ἀπόκρυφα,codes corrected,ἀπόκρυφα G614 ἀπόκρυφος A1B-APN A-APN,ἀπόκρυφα G614 ἀπόκρυφος A1B-APN A-APN
+SIR 26:22,ὕπανδρος,codes corrected (adjective),ὕπανδρος G5220 ὕπανδρος  N-GSM,ὕπανδρος G5220 ὕπανδρος A1B-NSF A-NSF
+SIR 27:2,ἀναμέσον,tagged (ἀνὰ μέσον written as one word),ἀναμέσον G303 ἀνά  PREP,"ἀναμέσον G303,G3319 ἀνά μέσος P+A1-ASN PREP"
+SIR 27:2,ἀναμέσον,tagged (ἀνὰ μέσον written as one word),ἀναμέσον G303 ἀνά  PREP,"ἀναμέσον G303,G3319 ἀνά μέσος P+A1-ASN PREP"
+SIR 27:11,διαπαντὸς,tagged as the adverb διαπαντός,διαπαντὸς G1223 διά  PREP,διαπαντὸς G1275 διαπαντός D ADV
+SIR 29:26,εἴτι,Packard code added,εἴτι G11375 εἴ τι  CONJ,εἴτι G11375 εἴ τι C CONJ
+SIR 33:7,Διατί,tagged as the adverb διατί,Διατί G1223 διά  PREP,Διατί G1302 διατί D ADV-I
+SIR 39:3,ἀπόκρυφα,codes corrected,ἀπόκρυφα G614 ἀπόκρυφος D-APN ,ἀπόκρυφα G614 ἀπόκρυφος A1B-APN A-APN
+SIR 43:30,καθόσον,codes corrected (adverb),καθόσον G11743 καθόσον  N-ASM,καθόσον G11743 καθόσον D ADV
+SIR 44:23,δεκαδύο,"number corrected (δεκαδύο, G1177)",δεκαδύο G1427 δώδεκα  A-NUI,δεκαδύο G1177 δεκαδύο M A-NUI
+SIR 45:13,διαπαντός,tagged as the adverb διαπαντός,διαπαντός G1223 διά  PREP,διαπαντός G1275 διαπαντός D ADV
+SIR 48:25,ἀπόκρυφα,codes corrected,ἀπόκρυφα G614 ἀπόκρυφος A1B-APN A-APN,ἀπόκρυφα G614 ἀπόκρυφος A1B-APN A-APN
+SIR 50:27,Σειρὰχ,tagged (unknown form),Σειρὰχ    ,Σειρὰχ G15116 Σειράχ N-GSM N-PRI
+BAR 1:4,ὠσὶ,"number corrected (ears, not εἰμί)",ὠσὶ G5600 εἰμί V9-PAS3P V-PAS-3P,ὠσὶ G3775 οὖς N3T-DPN N-DPN
+1MA 1:36,διαπαντός,tagged as the adverb διαπαντός,διαπαντός G1223 διά  PREP,διαπαντός G1275 διαπαντός D ADV
+1MA 2:7,ἱνατί,tagged as the adverb ἱνατί,ἱνατί G2443 ἵνα  CONJ,ἱνατί G2444 ἱνατί D ADV-I
+1MA 2:13,ἱνατί,tagged as the adverb ἱνατί,ἱνατί G2443 ἵνα  CONJ,ἱνατί G2444 ἱνατί D ADV-I
+1MA 3:5,καὶτοὺς,split fused words,καὶτοὺς,καὶ τοὺς
+1MA 4:12,ἐξεναντίας,tagged (ἐξ ἐναντίας written as one word),ἐξεναντίας G1537 ἐκ  PREP,"ἐξεναντίας G1537,G1727 ἐκ ἐναντίος P+A1A-GSF ADV"
+1MA 4:17,ἐξεναντίας,tagged (ἐξ ἐναντίας written as one word),ἐξεναντίας G1537 ἐκ  PREP,"ἐξεναντίας G1537,G1727 ἐκ ἐναντίος P+A1A-GSF ADV"
+1MA 6:12,διακενῆς,tagged (διὰ κενῆς written as one word),διακενῆς G1223 διά  PREP,"διακενῆς G1223,G2756 διά κενός P+A1-GSF ADV"
+1MA 6:58,καὶποιήσωμεν,split fused words,καὶποιήσωμεν,καὶ ποιήσωμεν
+1MA 7:28,ἀναμέσον,tagged (ἀνὰ μέσον written as one word),ἀναμέσον G303 ἀνά  PREP,"ἀναμέσον G303,G3319 ἀνά μέσος P+A1-ASN PREP"
+1MA 8:15,διαπαντὸς,tagged as the adverb διαπαντός,διαπαντὸς G1223 διά  PREP,διαπαντὸς G1275 διαπαντός D ADV
+1MA 8:31,διατί,tagged as the adverb διατί,διατί G1223 διά  PREP,διατί G1302 διατί D ADV-I
+1MA 9:45,ἐξεναντίας,tagged (ἐξ ἐναντίας written as one word),ἐξεναντίας G1537 ἐκ  PREP,"ἐξεναντίας G1537,G1727 ἐκ ἐναντίος P+A1A-GSF ADV"
+1MA 10:48,ἐξεναντίας,tagged (ἐξ ἐναντίας written as one word),ἐξεναντίας G1537 ἐκ  PREP,"ἐξεναντίας G1537,G1727 ἐκ ἐναντίος P+A1A-GSF ADV"
+1MA 10:70,διατί,tagged as the adverb διατί,διατί G1223 διά  PREP,διατί G1302 διατί D ADV-I
+1MA 11:68,ἐξεναντίας,tagged (ἐξ ἐναντίας written as one word),ἐξεναντίας G1537 ἐκ  PREP,"ἐξεναντίας G1537,G1727 ἐκ ἐναντίος P+A1A-GSF ADV"
+1MA 12:44,ἱνατί,tagged as the adverb ἱνατί,ἱνατί G2443 ἵνα  CONJ,ἱνατί G2444 ἱνατί D ADV-I
+1MA 13:40,ἀναμέσον,tagged (ἀνὰ μέσον written as one word),ἀναμέσον G303 ἀνά  PREP,"ἀναμέσον G303,G3319 ἀνά μέσος P+A1-ASN PREP"
+1MA 16:5,ἀναμέσον,tagged (ἀνὰ μέσον written as one word),ἀναμέσον G303 ἀνά  PREP,"ἀναμέσον G303,G3319 ἀνά μέσος P+A1-ASN PREP"
+2MA 1:15,κἀκείνου,number and lemma corrected (crasis),κἀκείνου G12331 καΐἐκεῖνος C+RD-GSM ,κἀκείνου G2548 κἀκεῖνος C+RD-GSM D-GSM-K
+2MA 1:27,ἔπιδε,codes corrected (Rahlfs),ἔπιδε G1896 ἐφοράω VBI-AAD2S V-AAM-2S,ἔπιδε G1896 ἐφοράω VB-AAD2S V-2AAM-2S
+2MA 2:4,δὲν,misprint corrected (Rahlfs: δὲ ἐν),δὲν G1161 δέ X PRT,δὲ G1161 δέ X CONJ
+2MA 4:27,εὐτάκνει,misprint corrected (Rahlfs),εὐτάκνει    ,εὐτάκτει G15604 εὐτακτέω V2-PAD2S V-PAM-2S
+2MA 9:16,δὲν,misprint corrected (Rahlfs: δὲ ἐν),δὲν G1161 δέ X PRT,δὲ G1161 δέ X CONJ
+2MA 10:13,παρέκαστα,tagged (παρ᾿ ἕκαστα written as one word),παρέκαστα    ,"παρέκαστα G3844,G1538 παρά ἕκαστος P+A1-APN ADV"
+2MA 10:14,παρέκαστα,tagged (παρ᾿ ἕκαστα written as one word),παρέκαστα    ,"παρέκαστα G3844,G1538 παρά ἕκαστος P+A1-APN ADV"
+2MA 14:24,διαπαντὸς,tagged as the adverb διαπαντός,διαπαντὸς G1223 διά  PREP,διαπαντὸς G1275 διαπαντός D ADV
+2MA 14:28,τ,misprint corrected (Rahlfs: τοῦ),τ    ,τοῦ G3588 ὁ RA-GSM T-GSM
+2MA 14:34,διαπαντὸς,tagged as the adverb διαπαντός,διαπαντὸς G1223 διά  PREP,διαπαντὸς G1275 διαπαντός D ADV
+1ES 5:11,δεκαδύο,"number corrected (δεκαδύο, G1177)",δεκαδύο G1427 δώδεκα  A-NUI,δεκαδύο G1177 δεκαδύο M A-NUI
+1ES 5:12,ἐνακόσιοι,codes added (numeral),"ἐνακόσιοι G10953,G5627 ἐνακόσιοι ἐννακόσιοι  A-NPM","ἐνακόσιοι G10953,G5627 ἐνακόσιοι ἐννακόσιοι M A-NPM"
+1ES 6:22,ὑπομνημάτιστο,misprint corrected (Rahlfs),ὑπομνημάτιστο    ,ὑπεμνημάτιστο G15705 ὑπομνηματίζομαι VBI-YMI3S V-LPI-3S
+1ES 8:35,δεκαδύο,"number corrected (δεκαδύο, G1177)",δεκαδύο G1427 δώδεκα  A-NUI,δεκαδύο G1177 δεκαδύο M A-NUI
+1ES 8:54,δεκαδύο,"number corrected (δεκαδύο, G1177)",δεκαδύο G1427 δώδεκα  A-NUI,δεκαδύο G1177 δεκαδύο M A-NUI
+3MA 2:1,ἐξεναντίας,tagged (ἐξ ἐναντίας written as one word),ἐξεναντίας G1537 ἐκ  PREP,"ἐξεναντίας G1537,G1727 ἐκ ἐναντίος P+A1A-GSF ADV"
+3MA 3:23,παρέκαστα,tagged (παρ᾿ ἕκαστα written as one word),παρέκαστα    ,"παρέκαστα G3844,G1538 παρά ἕκαστος P+A1-APN ADV"
+3MA 4:6,μυροβραχῆ,tagged,μυροβραχῆ    ,μυροβραχῆ G15652 μυροβραχής A3H-ASF A-ASF
+3MA 6:3,ἔπιδε,codes corrected (Rahlfs),ἔπιδε G1896 ἐφοράω P+X- PREP,ἔπιδε G1896 ἐφοράω VB-AAD2S V-2AAM-2S
+3MA 6:12,ἔπιδε,codes corrected (Rahlfs),ἔπιδε G1896 ἐφοράω VBI-AAD2S V-AAM-2S,ἔπιδε G1896 ἐφοράω VB-AAD2S V-2AAM-2S
+3MA 7:6,διαπαντὸς,tagged as the adverb διαπαντός,διαπαντὸς G1223 διά  PREP,διαπαντὸς G1275 διαπαντός D ADV
+3MA 7:19,κἀκεῖ,lemma and code corrected (crasis),κἀκεῖ G2546 καΐἐκεῖ C+D CONJ,κἀκεῖ G2546 κἀκεῖ C+D ADV-K
+4MA 1:35,Τὸ βιβλίον Μακκαβαίων Δ ὡς ἀπόκρυφον δὲν συγκατελέχθη ὑπὸ τῆ...,removed editorial note (not Scripture),Τὸ βιβλίον Μακκαβαίων Δ ὡς ἀπόκρυφον δὲν συγκατελέχθη ὑπὸ τῆς Ἐκκλησίας μεταξὺ τῶν κανονικῶν βιβλίων τῆς Παλαιᾶς Διαθήκης Ἐν τούτοις λόγῳ τῆς σπουδαιότητος τοῦ περιεχομένου αὐτοῦ καὶ τῆς συμπεριλήψεώς του εἰς ἀρχαῖα χειρόγραφα τῆς Μεταφράσεως τῶν Ἑβδομήκοντα Ο ἐκδίδεται συνήθως μετὰ τῶν ἄλλων βιβλίων τῶν Μακκαβαίων Α´-Γ,
+4MA 2:19,διατί,tagged as the adverb διατί,διατί G1223 διά  PREP,διατί G1302 διατί D ADV-I
+4MA 5:7,διατί,tagged as the adverb διατί,διατί G1223 διά  PREP,διατί G1302 διατί D ADV-I
+4MA 5:9,κἀμοῦ,tagged (crasis),κἀμοῦ    ,κἀμοῦ G2504 κἀγώ C+RP-GS P-1GS-K
+4MA 11:3,κἀμὲ,Robinson code added (crasis),κἀμὲ G2504 κἀγώ C+R-AS CONJ,κἀμὲ G2504 κἀγώ C+RP-AS P-1AS-K
+BEL 1:4,διατί,tagged as the adverb διατί,διατί G1223 διά  PREP,διατί G1302 διατί D ADV-I
+LJE 1:7,κετεξυσμένη,misprint corrected (Rahlfs),κετεξυσμένη    ,κατεξυσμένη G15634 καταξύω V1-XPPNSF V-RPP-NSF
+LJE 1:24,στι,misprint corrected (Rahlfs),στι    ,ἔστι G2076 εἰμί V9-PAI3S V-PAI-3S
+LJE 1:53,ἀναμέσον,tagged (ἀνὰ μέσον written as one word),ἀναμέσον G303 ἀνά  PREP,"ἀναμέσον G303,G3319 ἀνά μέσος P+A1-ASN PREP"
+LJE 1:61,καὶνεφέλαις,split fused words,καὶνεφέλαις,καὶ νεφέλαις
+LJE 1:67,ἐστὶκρείττῳ,split fused words,ἐστὶκρείττῳ,ἐστὶ κρείττω
+TOB 1:3,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 1:10,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 1:17,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 1:19,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 1:20,Τωβίου,number/lemma as in Rahlfs,G10667 Τωβίου,G15702 Τωβίας
+TOB 1:20,Τωβίου,Packard as in Rahlfs,N-GSM,N1T-GSM
+TOB 1:22,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 6:7,Ἀζαρία,number/lemma as in Rahlfs,G9875 Αζαρια,G9053 Αζαριας
+TOB 6:7,Ἀζαρία,Packard as in Rahlfs,N-VSM,N1T-VSM
+TOB 6:14,Ἀζαρία,number/lemma as in Rahlfs,G9875 Αζαρια,G9053 Αζαριας
+TOB 6:14,Ἀζαρία,Packard as in Rahlfs,N-VSM,N1T-VSM
+TOB 7:3,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 7:9,Ἀζαρία,number/lemma as in Rahlfs,G9875 Αζαρια,G9053 Αζαριας
+TOB 7:9,Ἀζαρία,Packard as in Rahlfs,N-VSM,N1T-VSM
+TOB 9:2,Ἀζαρία,number/lemma as in Rahlfs,G9875 Αζαρια,G9053 Αζαριας
+TOB 9:2,Ἀζαρία,Packard as in Rahlfs,N-VSM,N1T-VSM
+TOB 11:1,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 11:15,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 11:16,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 14:4,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 14:8,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 14:9,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 14:15,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+TOB 14:15,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+JDT 1:1,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+JDT 2:21,Νινευῆ,number/lemma as in Rahlfs,G3535 Νινευη,G7544 Νινευη
+JDT 6:9,εἴπερ,number/lemma as in Rahlfs,G1512 εἴπερ,G13859 εἴπερ
+JDT 8:1,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 8:4,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 8:9,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 8:32,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 9:1,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 10:10,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 10:23,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 11:5,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 12:2,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 12:4,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 12:14,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 12:16,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 12:18,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 13:1,ΩΣ,number/lemma as in Rahlfs,G5745 Ως,G5613 ὡς
+JDT 13:2,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 13:3,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 13:4,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 13:11,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 14:1,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 14:7,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 14:8,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 14:14,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 14:17,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 15:8,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 15:11,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 15:14,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 16:1,Ἰουδίθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 16:6,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 16:19,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 16:20,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 16:21,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+JDT 16:25,Ἰουδὶθ,number/lemma as in Rahlfs,G5963 Ιουδιν,G14314 Ἰουδίθ
+WIS 12:5,θοῖναν,number/lemma as in Rahlfs,G14259 θοίνη,G15614 θοίνη
+SIR 15:10,ρηθήσεται,number/lemma as in Rahlfs,G2046 εἶπον,G4483 εἶπον
+SIR 43:20,πνεύσει,number/lemma as in Rahlfs,G4154 πνεύω,G14917 πνεύω
+SIR 43:20,πνεύσει,Packard as in Rahlfs,VF-FAI3S,VAI-FAI3S
+SIR 48:12,Ἐλισαιὲ,number/lemma as in Rahlfs,G13914 Ἐλεισαῖε,G9268 Ελισαιε
+SIR 49:13,Νεεμίου,number/lemma as in Rahlfs,G11095 Νεεμίου,G15655 Νεεμείας
+SIR 49:13,Νεεμίου,Packard as in Rahlfs,N-GSM,N1T-GSM
+1MA 3:17,Ἰούδᾳ,number/lemma as in Rahlfs,G2448 Ιουδα,G2455 Ἰούδας
+1MA 3:17,Ἰούδᾳ,Packard as in Rahlfs,N-DSM,N1T-DSM
+1MA 5:20,Ἰούδᾳ,number/lemma as in Rahlfs,G2448 Ιουδα,G2455 Ἰούδας
+1MA 5:20,Ἰούδᾳ,Packard as in Rahlfs,N-DSM,N1T-DSM
+1MA 7:30,Ἰούδᾳ,number/lemma as in Rahlfs,G2448 Ιουδα,G2455 Ἰούδας
+1MA 7:30,Ἰούδᾳ,Packard as in Rahlfs,N-DSM,N1T-DSM
+1MA 7:31,Ἰούδᾳ,number/lemma as in Rahlfs,G2448 Ιουδα,G2455 Ἰούδας
+1MA 7:31,Ἰούδᾳ,Packard as in Rahlfs,N-DSM,N1T-DSM
+2MA 3:8,Κοίλην,number/lemma as in Rahlfs,G6622 κοῖλος,G14466 Κοίλη
+2MA 3:8,Κοίλην,Packard as in Rahlfs,N3E-ASF,N1-ASF
+2MA 8:12,Ἰούδᾳ,number/lemma as in Rahlfs,G2448 Ιουδα,G2455 Ἰούδας
+2MA 8:12,Ἰούδᾳ,Packard as in Rahlfs,N-DSM,N1T-DSM
+2MA 12:21,στενότητα,number/lemma as in Rahlfs,G15169 στενότης,G15689 στενότης
+2MA 13:1,Ἀντίοχον,number/lemma as in Rahlfs,G13372 Ἀντίοχος,G15539 Ἀντίοχος
+2MA 15:15,Ἰούδᾳ,number/lemma as in Rahlfs,G2448 Ιουδα,G2455 Ἰούδας
+2MA 15:15,Ἰούδᾳ,Packard as in Rahlfs,N-DSM,N1T-DSM
+1ES 2:20,Κοίλην,number/lemma as in Rahlfs,G6622 κοῖλος,G14466 Κοίλη
+1ES 2:20,Κοίλην,Packard as in Rahlfs,N3E-ASF,N1-ASF
+1ES 2:23,Κοίλην,number/lemma as in Rahlfs,G6622 κοῖλος,G14466 Κοίλη
+1ES 2:23,Κοίλην,Packard as in Rahlfs,N3E-ASF,N1-ASF
+1ES 5:8,Νεεμίου,number/lemma as in Rahlfs,G11095 Νεεμίου,G15655 Νεεμείας
+1ES 5:8,Νεεμίου,Packard as in Rahlfs,N-GSM,N1T-GSM
+1ES 8:33,Ἠλάμ,number/lemma as in Rahlfs,G5743 αιλαμ,G15611 Ηλαμ
+3MA 3:15,Κοίλην,number/lemma as in Rahlfs,G6622 κοῖλος,G14466 Κοίλη
+3MA 3:15,Κοίλην,Packard as in Rahlfs,N3E-ASF,N1-ASF
+3MA 5:31,θοῖναν,number/lemma as in Rahlfs,G14259 θοίνη,G15614 θοίνη
+4MA 11:1,Ως,number/lemma as in Rahlfs,G5745 Ως,G5613 ὡς
+4MA 12:1,Ως,number/lemma as in Rahlfs,G5745 Ως,G5613 ὡς
+S3Y 1:65,Ἀζαρία,number/lemma as in Rahlfs,G9875 Αζαρια,G9053 Αζαριας
+S3Y 1:65,Ἀζαρία,Packard as in Rahlfs,N-VSM,N1T-VSM
+SUS 1:54,εἴπερ,number/lemma as in Rahlfs,G1512 εἴπερ,G13859 εἴπερ
+TOB 13:18,ἐροῦσι,number/lemma as in Rahlfs (same word elsewhere),G2046 εἶπον,G4483 εἶπον
+TOB 1:6,γεννημάτων,Packard code added,,N3M-GPN
+TOB 1:7,γεννημάτων,Packard code added,,N3M-GPN
+TOB 1:21,Ἀραράθ,Packard code added,,N-GSM
+TOB 5:14,γεννημάτων,Packard code added,,N3M-GPN
+TOB 10:13,εὐώδωσε,Packard code added,,VC-AAI3S
+TOB 14:14,εἰκοσιεπτὰ,Packard code added,,M
+TOB 5:18,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+JDT 1:15,ἐξωλόθρευσεν,Packard code added,,VA-AAI3S
+JDT 3:8,ἐξολοθρεῦσαι,Packard code added,,VA-AAN
+JDT 5:15,ἐξωλόθρευσαν,Packard code added,,VA-AAI3P
+JDT 5:18,ἐξωλοθρεύθησαν,Packard code added,,VA-API3P
+JDT 6:2,ἐξολοθρεύσει,Packard code added,,VA-FAI3S
+JDT 6:8,ἐξολοθρευθῇς,Packard code added,,VA-APS2S
+JDT 6:9,ληφθήσονται,Packard code added,,VBI-FPI3P
+JDT 8:21,ληφθῆναι,Packard code added,,VBI-APN
+JDT 10:4,ψέλλια,Packard code added,,N2N-APN
+JDT 14:13,ἐξολοθρευθῶσιν,Packard code added,,VA-APS3P
+JDT 16:17,ἐπανισταμένοις,Packard code added,,VHI-XMPDPM
+JDT 5:20,ἐκπολεμήσομεν,lemma and number corrected (ἐκπολεμέω),G4170 ἐπολεμέω,G15733 ἐκπολεμέω
+JDT 7:23,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+JDT 15:7,κῶμαι,"number corrected (κώμη, not κόμη)",G2864 κώμη,G2968 κώμη
+WIS 17:18,κοιλοτάτων,number/lemma as in Rahlfs (same word elsewhere),G6622 κοῖλος,G14466 Κοίλη
+WIS 5:16,λήψονται,Packard code added,,VBI-FMI3P
+WIS 15:8,ἐλήφθη,Packard code added,,VBI-API3S
+WIS 18:25,ὀλοθρεύων,Packard code added,,V1-PAPNSM
+WIS 2:3,ἀποβήσεται,lemma corrected (the words are of ἀποβαίνω),G576 ἀναβαίνω,G576 ἀποβαίνω
+SIR 1:17,γεννημάτων,Packard code added,,N3M-GPN
+SIR 2:6,ἀντιλήψεταί,Packard code added,,VBI-FMI3S
+SIR 6:19,γεννημάτων,Packard code added,,N3M-GPN
+SIR 9:17,ἐπαινεθήσεται,Packard code added,,V2-FPI3S
+SIR 15:1,καταλήψεται,Packard code added,,VBI-FMI3S
+SIR 20:9,εὕρημα,Packard code added,,N3M-ASN
+SIR 24:19,γεννημάτων,Packard code added,,N3M-GPN
+SIR 27:8,καταλήψῃ,Packard code added,,VBI-FMI2S
+SIR 29:1,δανειεῖ,Packard code added,,VF2-FAI3S
+SIR 29:12,ταμείοις,Packard code added,,N-DPN
+SIR 39:17,θημωνία,Packard code added,,N1A-NSF
+SIR 42:7,λῆψις,Packard code added,,N3I-NSF
+SIR 45:18,Ἀβειρὼν,Packard code added,,N-NSM
+SIR 45:20,πρωτογεννημάτων,Packard code added,,N3M-GPN
+SIR 46:18,Φυλιστιείμ,Packard code added,,N-NSM
+SIR 47:7,Φυλιστιεὶμ,Packard code added,,N-NSM
+SIR 49:14,ἀνελήφθη,Packard code added,,VB-API3S
+SIR 50:26,Φυλιστιεὶμ,Packard code added,,N-NSM
+SIR 14:15,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+SIR 16:10,ἐπισυναχθέντας,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+SIR 18:16,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+SIR 23:7,ἁλῷ,"number corrected (ἁλίσκω, not ἅλων)",G257 ἁλίσκω,G6538 ἁλίσκω
+SIR 35:15,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+SIR 37:2,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+SIR 46:4,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+SIR 47:4,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+BAR 1:3,Ἰωακεὶμ,Packard code added,,N-NSM
+BAR 1:7,Ἰωακεὶμ,Packard code added,,N-NSM
+BAR 2:17,ἐλήφθη,Packard code added,,VBI-API3S
+1MA 1:41,Ἀντίοχος,number/lemma as in Rahlfs (same word elsewhere),G13372 Ἀντίοχος,G15539 Ἀντίοχος
+1MA 3:25,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 3:26,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 3:27,Ἀντίοχος,number/lemma as in Rahlfs (same word elsewhere),G13372 Ἀντίοχος,G15539 Ἀντίοχος
+1MA 4:5,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 4:13,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 4:19,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 4:21,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 4:35,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 5:44,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 5:61,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 9:13,Ἰούδᾳ,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 9:16,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 9:22,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 9:23,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 9:26,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 9:28,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 9:31,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 13:8,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 16:10,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+1MA 1:61,προενόμευσαν,Packard code added,,VF-AAI3P
+1MA 2:7,οἴμοι,Packard code added,,I
+1MA 2:58,ἀνελήφθη,Packard code added,,VB-API3S
+1MA 2:67,προσάξατε,Packard code added,,VF-AAD2P
+1MA 3:8,ἐξωλόθρευσεν,Packard code added,,VA-AAI3S
+1MA 3:24,Φυλιστιείμ,Packard code added,,N-NSM
+1MA 3:55,δεκάρχους,Packard code added,,M
+1MA 7:7,ἐξολόθρευσιν,Packard code added,,N3I-ASF
+1MA 7:41,ὀγδοηκονταπέντε,Packard code added,,M
+1MA 9:58,συλλήψεται,Packard code added,,VBI-FMI3S
+1MA 10:40,δεκαπέντε,Packard code added,,M
+1MA 11:4,θημωνίας,Packard code added,,N1A-APF
+1MA 11:34,γεννημάτων,Packard code added,,N3M-GPN
+1MA 12:50,συνελήφθη,Packard code added,,VBI-API3S
+1MA 2:52,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+1MA 3:58,ἐπισυνηγμένοις,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 4:28,ἐκπολεμῆσαι,lemma and number corrected (ἐκπολεμέω),G4170 ἐπολεμέω,G15733 ἐκπολεμέω
+1MA 5:9,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 5:10,ἐπισυνηγμένα,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 5:15,ἐπισυνῆχθαι,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 5:38,ἐπισυνηγμένα,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 5:53,ἐπισυνάγων,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 5:64,ἐπισυνήγοντο,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 7:12,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 9:42,ἕλος,"number corrected (ἕλος, not ἧλος)",G2247 ἕλος,G13148 ἕλος
+1MA 9:45,ἕλος,"number corrected (ἕλος, not ἧλος)",G2247 ἕλος,G13148 ἕλος
+1MA 10:40,δεκαπέντε,lemma corrected,G1178 ιε,G1178 δεκαπέντε
+1MA 10:61,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 11:20,ἐκπολεμῆσαι,lemma and number corrected (ἐκπολεμέω),G4170 ἐπολεμέω,G15733 ἐκπολεμέω
+1MA 11:45,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 11:47,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 11:55,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1MA 15:31,ἐκπολεμήσομεν,lemma and number corrected (ἐκπολεμέω),G4170 ἐπολεμέω,G15733 ἐκπολεμέω
+1MA 15:37,ἐμβὰς,lemma corrected (the words are of ἐμβαίνω),G1684 ἐκβαίνω,G1684 ἐμβαίνω
+1MA 3:6,,verse split as printed,1MA 3:6,3:6 (21 words) + 3:9 (9 words)
+1MA 3:52,,verse split as printed,1MA 3:52,3:51 (15 words) + 3:52 (16 words)
+2MA 5:5,Ἀντιόχου,number/lemma as in Rahlfs (same word elsewhere),G13372 Ἀντίοχος,G15539 Ἀντίοχος
+2MA 12:21,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+2MA 12:22,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+2MA 14:17,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+2MA 15:17,Ἰούδα,number/lemma as in Rahlfs (same word elsewhere),G2448 Ιουδα,G2455 Ἰούδας
+2MA 8:19,Σενναχηρείμ,Packard code added,,N-NSM
+2MA 13:2,εἰκοσιδύο,Packard code added,,M
+2MA 13:21,κατελήφθη,Packard code added,,VBI-API3S
+2MA 15:22,Σενναχηρεὶμ,Packard code added,,N-NSM
+2MA 15:22,ὀγδοηκονταπέντε,Packard code added,,M
+2MA 15:39,καταμόνας,Packard code added,,D
+2MA 1:27,ἐπισυνάγαγε,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+2MA 2:13,ἐπισυνήγαγε,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+2MA 2:14,ἐπισυνήγαγε,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+2MA 2:18,ἐπισυνάξει,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+2MA 7:8,οὐχί,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+2MA 9:24,ἀποβαίνῃ,lemma corrected (the words are of ἀποβαίνω),G576 ἀναβαίνω,G576 ἀποβαίνω
+2MA 9:25,ἀποβησόμενον,lemma corrected (the words are of ἀποβαίνω),G576 ἀναβαίνω,G576 ἀποβαίνω
+2MA 12:3,ἐμβῆναι,lemma corrected (the words are of ἐμβαίνω),G1684 ἐκβαίνω,G1684 ἐμβαίνω
+1ES 5:12,Ἠλὰμ,number/lemma as in Rahlfs (same word elsewhere),G5743 αιλαμ,G15611 Ηλαμ
+1ES 1:37,εἰκοσιπέντε,Packard code added,,M
+1ES 2:12,εἰκοσιεννέα,Packard code added,,M
+1ES 3:2,εἰκοσιεπτὰ,Packard code added,,M
+1ES 5:9,ἑβδομηκονταδύο,Packard code added,,M
+1ES 5:9,ἑβδομηκονταδύο,Packard code added,,M
+1ES 5:10,πεντηκονταέξ,Packard code added,,M
+1ES 5:11,Φαὰθ,Packard code added,,N-GSM
+1ES 5:12,πεντηκοντατέσσαρες,Packard code added,,M
+1ES 5:12,ἑβδομηκονταπέντε,Packard code added,,M
+1ES 5:12,τεσσαρακονταοκτώ,Packard code added,,M
+1ES 5:13,εἰκοσιδύο,Packard code added,,M
+1ES 5:14,τριακονταεπτά,Packard code added,,M
+1ES 5:14,πεντηκοντατέσσαρες,Packard code added,,M
+1ES 5:15,ἐνενηκονταδύο,Packard code added,,M
+1ES 5:15,ἑξηκονταεπτά,Packard code added,,M
+1ES 5:15,τριακονταδύο,Packard code added,,M
+1ES 5:16,τριακονταδύο,Packard code added,,M
+1ES 5:16,εἰκοσιτρεῖς,Packard code added,,M
+1ES 5:17,εἰκοσιτρεῖς,Packard code added,,M
+1ES 5:18,πεντηκονταπέντε,Packard code added,,M
+1ES 5:18,τεσσαρακονταδύο,Packard code added,,M
+1ES 5:19,εἰκοσιπέντε,Packard code added,,M
+1ES 5:19,τεσσαρακοντατρεῖς,Packard code added,,M
+1ES 5:20,εἰκοσιδύο,Packard code added,,M
+1ES 5:21,εἰκοσιδύο,Packard code added,,M
+1ES 5:21,πεντηκονταδύο,Packard code added,,M
+1ES 5:21,πεντηκονταέξ,Packard code added,,M
+1ES 5:22,εἰκοσιπέντε,Packard code added,,M
+1ES 5:24,πεντηκονταδύο,Packard code added,,M
+1ES 5:25,τεσσαρακονταεπτά,Packard code added,,M
+1ES 5:25,δεκαεπτά,Packard code added,,M
+1ES 5:26,ἑβδομηκοντατέσσαρες,Packard code added,,M
+1ES 5:27,εἰκοσιοκτώ,Packard code added,,M
+1ES 5:28,τριακονταεννέα,Packard code added,,M
+1ES 5:29,Σουδά,Packard code added,,N-NSM
+1ES 5:35,ἑβδομηκονταδύο,Packard code added,,M
+1ES 5:37,πεντηκονταδύο,Packard code added,,M
+1ES 5:41,τριακονταεπτά,Packard code added,,M
+1ES 5:41,τεσσαρακονταπέντε,Packard code added,,M
+1ES 5:42,τριακονταπέντε,Packard code added,,M
+1ES 5:42,τριακονταέξ,Packard code added,,M
+1ES 5:42,τεσσαρακονταπέντε,Packard code added,,M
+1ES 5:42,εἰκοσιπέντε,Packard code added,,M
+1ES 5:43,ηὔξαντο,Packard code added,,VA-AMI3P
+1ES 5:52,ηὔξαντο,Packard code added,,VA-AMI3P
+1ES 6:31,ληφθῆναι,Packard code added,,VBI-APN
+1ES 8:31,Φαὰθ,Packard code added,,N-GSM
+1ES 8:37,εἰκοσιοκτώ,Packard code added,,M
+1ES 8:39,Ἐλιφαλὰ,Packard code added,,N-NSM
+1ES 8:63,ἐνενηκονταέξ,Packard code added,,M
+1ES 8:63,ἑβδομηκονταδύο,Packard code added,,M
+1ES 9:5,ἔννατος,Packard code added,,A1-NSM
+1ES 9:26,Ἀσεβίας,Packard code added,,N-NSM
+1ES 9:27,Ματθανίας,Packard code added,,N1T-NSM
+1ES 9:31,Ματθανίας,Packard code added,,N1T-NSM
+1ES 1:25,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+1ES 4:22,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+1ES 4:28,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+1ES 4:28,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+1ES 4:32,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+1ES 4:34,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+1ES 4:35,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+1ES 5:49,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1ES 8:69,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1ES 8:85,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+1ES 8:88,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1ES 9:5,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1ES 9:18,ἐπισυναχθέντες,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+1ES 9:55,ἐπισυνήχθησαν,lemma corrected (the words are of ἐπισυνάγω),G1996 ἐπάγω,G1996 ἐπισυνάγω
+3MA 5:30,ρηθεῖσι,number/lemma as in Rahlfs (same word elsewhere),G2046 εἶπον,G4483 εἶπον
+3MA 3:27,πανοικί,Packard code added,,D
+3MA 6:5,Σενναχηρείμ,Packard code added,,N-NSM
+3MA 1:15,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+3MA 5:1,χόλῳ,"number corrected (χόλος, not χωλός)",G5560 χόλος,G15719 χόλος
+3MA 5:30,χόλῳ,"number corrected (χόλος, not χωλός)",G5560 χόλος,G15719 χόλος
+4MA 2:6,εἴρηκεν,number/lemma as in Rahlfs (same word elsewhere),G2046 εἶπον,G4483 εἶπον
+4MA 2:6,εἴρηκεν,number as in the LXX modules (same word),G4483 εἶπον,G2046 εἶπον
+4MA 2:17,Ἀβειρὼν,Packard code added,,N-NSM
+4MA 5:12,οἰκτειρήσεις,Packard code added,,VA-FAI2S
+4MA 8:16,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+4MA 9:5,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+4MA 14:20,οὐχὶ,"number as in the LXX modules (οὐχί, G3780)",G3364,G3780
+S3Y 1:22,στυππίον,Packard code added,,N2N-NSN
+SUS 1:1,Ἰωακείμ,Packard code added,,N-NSM
+SUS 1:4,Ἰωακεὶμ,Packard code added,,N-NSM
+SUS 1:15,δύο,Robinson code added,,A-NUI
+SUS 1:28,Ἰωακείμ,Packard code added,,N-NSM
+SUS 1:29,Ἰωακείμ,Packard code added,,N-NSM
+SUS 1:59,ἐξολοθρεύσῃ,Packard code added,,VA-AAS3S
+SUS 1:63,Ἰωακεὶμ,Packard code added,,N-NSM
+BEL 1:24,ἐρεῖς,number/lemma as in Rahlfs (same word elsewhere),G2046 εἶπον,G4483 εἶπον
+BEL 1:24,ἐρεῖς,number as in the LXX modules (same word),G4483 εἶπον,G2046 εἶπον
+BEL 1:39,ἀποκατέστησε,Packard code added,,VF-AAI3S
+LJE 1:67,κρείττω,Robinson code added,,A-NPF
+LJE 1:1,,verse split as printed,LJE 1:1,1:1 (24 words) + 1:1a (17 words)
+SIR 0:1,,prologue tagged from the Rahlfs prologue,,"233 words, 233 tagged"
