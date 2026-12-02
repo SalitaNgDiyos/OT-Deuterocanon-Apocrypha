@@ -5,12 +5,15 @@ Digital version of the Greek Old Testament Bible
 
 ## Tagged deuterocanon (USFM), aligned to The Bible Maker verse layouts
 
-Updated 2026-12-02_1221 (Asia/Manila). The Greek deuterocanon and apocrypha books, tagged with Strong's/EPV numbers, morphology and lemmas, one folder per edition:
+Updated 2026-12-02_1234 (Asia/Manila). The Greek deuterocanon and apocrypha books, tagged with Strong's/EPV numbers, lemmas and morphology, one folder per edition:
 
+* USFM/Orthodox: the Apostoliki Diakonia Greek Old Testament of the Greek Orthodox Church, Packard (CATSS) and Robinson morphology. Verses follow The Bible Maker's Orthodox layout (Sirach prologue in chapter 0, Letter of Jeremiah 1:1a, the Prayer of Azariah as its own book).
 * USFM/Rahlfs: Rahlfs 1935 (CATSS text), Packard (CATSS) morphology. Verses follow The Bible Maker's Rahlfs layout.
 * USFM/Swete: Swete 1909-1930, Robinson morphology. Verses follow The Bible Maker's Swete layout (Sirach prologue in chapter 0, blank verses kept as empty verses).
 * USFM/Brenton-Greek: Brenton 1879 Greek, Robinson morphology. Verses follow The Bible Maker's Brenton layout (lettered verses such as Tobit 4:7a and Sirach 1:1a).
 
-Each book was re-split at the verse boundaries of its layout by matching the Greek words; no tagged word was added, removed or changed. ALIGNMENT-REPORT_2026-12-02_1221.md lists verses and tagged words per book and the verses that are empty on purpose (the edition's Greek has no text there). The Prayer of Manasseh and the Prayer of Azariah (S3Y) are kept as they were: the layouts hold them elsewhere (Swete and Rahlfs inside Daniel and the Odes) or not at all.
+Each book was re-split at the verse boundaries of its layout by matching the Greek words; no tagged word was lost in the re-splitting. ALIGNMENT-REPORT_2026-12-02_1234.md lists verses and tagged words per book and the verses that are empty on purpose (the edition's Greek has no text there). The Prayer of Manasseh and the Prayer of Azariah (S3Y) of the Rahlfs, Swete and Brenton folders are kept as they were: those layouts hold them elsewhere or not at all.
 
-tools/align_deutero.py is the program that did the re-splitting (AGPL-3.0-or-later). Its reference Greek is eliranwong/LXX-Swete-1930 (Swete) and the CATSS Rahlfs text; for Brenton it goes through the Rahlfs verse and its KJV Apocrypha verse in Sirach 30, 33 and 36 only, and uses Brenton's own verse numbers elsewhere.
+logs/ lists every correction made to words and tags: Orthodox_tagging_changes (the Orthodox text: misprints, fused words, an editorial note removed from 4 Maccabees 1:35, numbers and codes), Rahlfs_Swete_Brenton_corrections (the same number and lemma corrections in the other three), and Orthodox_needs_review (words whose right number GBL-EPV does not have yet).
+
+tools/ holds the programs that did the work (AGPL-3.0-or-later): align_deutero.py (verse re-splitting), tag_orthodox.py (Orthodox tagging), fix_sets.py (shared corrections) and their helpers. Their reference Greek is eliranwong/LXX-Swete-1930 (Swete) and the CATSS Rahlfs text; the tags are checked against the LXX Rahlfs+, Brenton+ and SweteLXX+ theWord modules and the GBL-EPV dictionary.
