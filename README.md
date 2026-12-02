@@ -5,7 +5,7 @@ Digital version of the Greek Old Testament Bible
 
 ## Tagged deuterocanon (USFM), aligned to The Bible Maker verse layouts
 
-Updated 2026-12-02_1234 (Asia/Manila). The Greek deuterocanon and apocrypha books, tagged with Strong's/EPV numbers, lemmas and morphology, one folder per edition:
+Updated 2026-12-02_1259 (Asia/Manila). The Greek deuterocanon and apocrypha books, tagged with Strong's/EPV numbers, lemmas and morphology, one folder per edition:
 
 * USFM/Orthodox: the Apostoliki Diakonia Greek Old Testament of the Greek Orthodox Church, Packard (CATSS) and Robinson morphology. Verses follow The Bible Maker's Orthodox layout (Sirach prologue in chapter 0, Letter of Jeremiah 1:1a, the Prayer of Azariah as its own book).
 * USFM/Rahlfs: Rahlfs 1935 (CATSS text), Packard (CATSS) morphology. Verses follow The Bible Maker's Rahlfs layout.
@@ -14,6 +14,6 @@ Updated 2026-12-02_1234 (Asia/Manila). The Greek deuterocanon and apocrypha book
 
 Each book was re-split at the verse boundaries of its layout by matching the Greek words; no tagged word was lost in the re-splitting. ALIGNMENT-REPORT_2026-12-02_1234.md lists verses and tagged words per book and the verses that are empty on purpose (the edition's Greek has no text there). The Prayer of Manasseh and the Prayer of Azariah (S3Y) of the Rahlfs, Swete and Brenton folders are kept as they were: those layouts hold them elsewhere or not at all.
 
-logs/ lists every correction made to words and tags: Orthodox_tagging_changes (the Orthodox text: misprints, fused words, an editorial note removed from 4 Maccabees 1:35, numbers and codes), Rahlfs_Swete_Brenton_corrections (the same number and lemma corrections in the other three), and Orthodox_needs_review (words whose right number GBL-EPV does not have yet).
+logs/ lists every correction made to words and tags: Orthodox_tagging_changes (the Orthodox text: misprints, fused words, an editorial note removed from 4 Maccabees 1:35, numbers and codes), Rahlfs_Swete_Brenton_corrections (the same number and lemma corrections in the other three), and Orthodox_needs_review (words whose right number GBL-EPV did not have yet). Deuterocanon_number_fixes_2026-12-02_1259 lists the later retagging to GBL-EPV 2026-12-02_1259, which settled those four words: γέρας G15738, ἠχώ G15739, ἐρεθισμός G7652 and σωρός G15740; ἐκπολεμέω moved from G15733 (ἐπιστρώννυμι) to its own G15741, and a few compound words (διευλαβέομαι, προσεῖπον, Ατηρ) now carry the numbers the LXX modules use.
 
-tools/ holds the programs that did the work (AGPL-3.0-or-later): align_deutero.py (verse re-splitting), tag_orthodox.py (Orthodox tagging), fix_sets.py (shared corrections) and their helpers. Their reference Greek is eliranwong/LXX-Swete-1930 (Swete) and the CATSS Rahlfs text; the tags are checked against the LXX Rahlfs+, Brenton+ and SweteLXX+ theWord modules and the GBL-EPV dictionary.
+tools/ holds the programs that did the work (AGPL-3.0-or-later): align_deutero.py (verse re-splitting), tag_orthodox.py (Orthodox tagging), fix_sets.py (shared corrections), fix_numbers.py (the 2026-12-02_1259 retagging of these files, the LXX modules and GBL-EPV together) and their helpers. Their reference Greek is eliranwong/LXX-Swete-1930 (Swete) and the CATSS Rahlfs text; the tags are checked against the LXX Rahlfs+, Brenton+ and SweteLXX+ theWord modules and the GBL-EPV dictionary.
